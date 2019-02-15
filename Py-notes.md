@@ -1,7 +1,7 @@
 ### String rows concatenation
-some string rows line by line are concatenated by default:  
+some string rows in object are concatenated by default even withou slashes:  
 ```python
-txt = ['first row text'
+txt = ['first row text', 
        ' second row text']
 print(txt)
 
