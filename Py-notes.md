@@ -1,4 +1,14 @@
-### Review attributes of module or function
+### String rows concatenation
+some string rows line by line are concatenated by default:  
+```python
+txt = ['first row text'
+       ' second row text']
+print(txt)
+
+['first row text second row text']
+```
+
+### Inspect attributes of module or function
 ```python
 dir(pd.DataFrame)
 
@@ -20,3 +30,4 @@ dis.dis(lambda x: x + 3)
               4 BINARY_ADD
               6 RETURN_VALUE
 ```
+
