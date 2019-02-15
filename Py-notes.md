@@ -1,11 +1,11 @@
 ### String rows concatenation
-some string rows in object are concatenated by default even withou slashes:  
+some string rows in object are concatenated by default even without backslashes:  
 ```python
-txt = ['first row text', 
-       ' second row text']
+txt = ['first row text, ' 
+       'second row text']
 print(txt)
 
-['first row text second row text']
+['first row text, second row text']
 ```
 
 ### Inspect attributes of module or function
