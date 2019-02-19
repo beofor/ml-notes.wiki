@@ -36,11 +36,10 @@ f prefix is similar to str.format() with replacement values inside string
 name = "Fred"
 f"He said his name is {name}."
 ```
-```
-'He said his name is Fred.'
-```
+`'He said his name is Fred.'`
 
-### Unpacking function arguments
+### Unpacking arguments of function
+(without it we get `missing 2 required positional arguments: 'y' and 'z'` error)
 ```python
 def print_vector(x, y, z):
     print(f'{x} {y} {z}')
@@ -48,3 +47,18 @@ vector = (0, 1, 0)
 print_vector(*vector)
 ```
 `0 1 0`
+
+### Function code attributes
+```python
+def greet(name):
+    print(f'Hello {name}')
+
+greet.__code__.co_consts
+```
+`(None, 'Hello ')`
+
+```
+greet.__code__.co_varnames
+```
+`('name',)`
+
